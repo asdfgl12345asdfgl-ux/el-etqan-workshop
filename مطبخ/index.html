@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ورشة الإتقان للمطابخ الحديثة</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-overlay">
+      <div class="hero-badge">✨ الجودة والإتقان</div>
+      <h1>ورشة الإتقان<br/>للمطابخ الحديثة</h1>
+      <p>اختر التصميم المناسب ومساقتك لبيت الأحلام تبدأ من هنا</p>
+      <div class="hero-btns">
+        <a href="#products" class="btn-hero">استعرض تصاميمنا</a>
+        <a href="#contact" class="btn-hero-outline">تواصل معنا</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">▼ اسكرول للأسفل</div>
+  </header>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-logo">ورشة الإتقان</div>
+    <ul>
+      <li><a href="#products">المنتجات</a></li>
+      <li><a href="#about">من نحن</a></li>
+      <li><a href="#saved">المحفوظات ❤️</a></li>
+      <li><a href="#contact">تواصل معنا</a></li>
+    </ul>
+  </nav>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="products-section">
+    <div class="section-header">
+      <span class="section-badge">تصاميمنا</span>
+      <h2 class="section-title">اختر مطبخك المثالي</h2>
+      <p class="section-sub">خبرة 15 سنة في تصنيع أفخم المطابخ</p>
+    </div>
+    <div class="products-grid">
+
+      <div class="card" onclick="openModal('modal1')">
+        <div class="card-img-wrap">
+          <img src="images/معرض 1.jpeg" alt="مطبخ 2.5×2.5" />
+          <div class="card-tag">2.5 × 2.5</div>
+        </div>
+        <div class="card-body">
+          <h3>مطبخ 2.5 × 2.5</h3>
+          <p>تصميم عملي ومميز يناسب المساحات المتوسطة بأعلى جودة</p>
+          <button class="btn-details">عرض التفاصيل ←</button>
+        </div>
+      </div>
+
+      <div class="card" onclick="openModal('modal2')">
+        <div class="card-img-wrap">
+          <img src="images/معرض2.jpeg" alt="مطبخ 4×4" />
+          <div class="card-tag">4 × 4</div>
+        </div>
+        <div class="card-body">
+          <h3>مطبخ 4 × 4</h3>
+          <p>تصميم فاخر للمساحات الكبيرة بخامات بريميوم</p>
+          <button class="btn-details">عرض التفاصيل ←</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about-section">
+    <div class="section-header">
+      <span class="section-badge light">من نحن</span>
+      <h2 class="section-title light">ورشة الإتقان</h2>
+    </div>
+    <div class="about-content">
+      <div class="about-text">
+        <p>متخصصون في تصنيع وتركيب المطابخ بأعلى معايير الجودة في بنها منذ أكثر من 15 عاماً.</p>
+        <ul class="about-list">
+          <li><span class="check">✅</span> خامات عالية الجودة</li>
+          <li><span class="check">✅</span> تصاميم حصرية</li>
+          <li><span class="check">✅</span> ضمان على التنفيذ</li>
+          <li><span class="check">✅</span> تركيب احترافي</li>
+        </ul>
+      </div>
+      <div class="about-stats">
+        <div class="stat">
+          <span>+500</span>
+          <p>عميل سعيد</p>
+        </div>
+        <div class="stat">
+          <span>15</span>
+          <p>سنة خبرة</p>
+        </div>
+        <div class="stat">
+          <span>+200</span>
+          <p>تصميم منفذ</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- VIDEOS -->
+    <div class="video-section">
+      <h3>🎬 شاهد أعمالنا</h3>
+      <div class="videos-slider" id="videosSlider">
+        <button class="slider-arrow slider-prev" onclick="slideVideos(-1)">&#10094;</button>
+        <div class="videos-track" id="videosTrack">
+          
+      <div class="videos-grid">
+        <video controls>
+          <source src="video/1.mp4" type="video/mp4" />
+        </video>
+        <video controls>
+          <source src="video/2.mp4" type="video/mp4" />
+        </video>
+        
+        <video controls>
+          <source src="video/3.mp4" type="video/mp4" />
+        </video>
+        
+        <video controls>
+          <source src="video/4.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+    <!-- معرض الأعمال -->
+    <div class="works-gallery-section">
+      <h3>📸 معرض الأعمال</h3>
+      <div class="works-gallery-grid">
+        <img src="images/09.jpeg" onclick="openLightbox(this.src, this)"/>
+        <img src="images/090.jpeg" onclick="openLightbox(this.src, this)"/>
+        <img src="images/098.jpeg" onclick="openLightbox(this.src, this)"/>
+        <img src="images/08.jpeg" onclick="openLightbox(this.src, this)"/>
+        <img src="images/07.jpeg" onclick="openLightbox(this.src, this)"/>
+        <img src="images/06.jpeg" onclick="openLightbox(this.src, this)"/>
+        <img src="images/05.jpeg" onclick="openLightbox(this.src, this)"/>
+        <img src="images/04.jpeg" onclick="openLightbox(this.src, this)"/>
+        <img src="images/03.jpeg" onclick="openLightbox(this.src, this)"/>
+        <img src="images/02.jpeg" onclick="openLightbox(this.src, this)"/>
+        <img src="images/01.jpeg" onclick="openLightbox(this.src, this)"/>
+        <img src="images/00.jpeg" onclick="openLightbox(this.src, this)"/>
+        <img src="images/000.jpeg" onclick="openLightbox(this.src, this)"/>
+        <img src="images/010.jpeg" onclick="openLightbox(this.src, this)"/>
+        <img src="images/020.jpeg" onclick="openLightbox(this.src, this)"/>
+        <img src="images/030.jpeg" onclick="openLightbox(this.src, this)"/>
+        <img src="images/040.jpeg" onclick="openLightbox(this.src, this)"/>
+      </div>
+    </div>
+        </div>
+        <button class="slider-arrow slider-next" onclick="slideVideos(1)">&#10095;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAVED -->
+  <section id="saved" class="saved-section">
+    <div class="section-header">
+      <span class="section-badge">مفضلتك</span>
+      <h2 class="section-title">الصور المحفوظة ❤️</h2>
+      <p class="section-sub">الصور اللي عجبتك هتلاقيها هنا</p>
+    </div>
+    <div id="saved-grid" class="saved-grid">
+      <div class="empty-saved">
+        <p>💔 لسه ما حفظتش صور</p>
+        <p>اضغط على ❤️ على أي صورة عجبتك</p>
+      </div>
+    </div>
+    <button class="btn-clear-saved" onclick="clearSaved()">🗑️ مسح كل المحفوظات</button>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact-section">
+    <div class="section-header">
+      <span class="section-badge">تواصل</span>
+      <h2 class="section-title">تواصل معنا</h2>
+    </div>
+    <div class="contact-cards">
+      <a href="tel:01105823919" class="contact-card">
+        <span class="contact-icon">📞</span>
+        <p>اتصل بنا</p>
+        <strong>01030294017</strong>
+        <strong>01128731773</strong>
+      </a>
+      <a href="https://wa.me/201105823919" target="_blank" class="contact-card whatsapp">
+        <span class="contact-icon">💬</span>
+        <p>واتساب</p>
+        <strong>01105823919</strong>
+        <p><b>  م.محمود</b></p>
+      </a>
+      
+      <a href="https://wa.me/201030294017" target="_blank" class="contact-card whatsapp">
+        <span class="contact-icon">💬</span>
+        <p>واتساب</p>
+        <strong>01030294017</strong>
+                <p><b>مهندس احمد  </b></p>
+
+      </a>
+      <div class="contact-card">
+        <span class="contact-icon">📍</span>
+        <p>العنوان</p>
+        <strong>بنها، طريق نقباس</strong>
+      </div>
+      <div class="contact-card">
+        <span class="contact-icon">🕐</span>
+        <p>مواعيد العمل</p>
+        <strong>السبت - الخميس:<br> 9ص - 9م</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 ورشة الإتقان للمطابخ الحديثة</p>
+    <p>بنها، طريق نقباس | 01105823919</p>
+  </footer>
+
+  <!-- MODAL 1 -->
+  <div id="modal1" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal1')">✕</span>
+      <h3>مطبخ 2.5 × 2.5</h3>
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchTab('modal1','gallery', this)">📸 المعرض</button>
+        <button class="tab-btn" onclick="switchTab('modal1','material', this)">🪟 الخامة</button>
+      </div>
+      <div class="tab-content active" id="modal1-gallery">
+        <div class="gallery-grid" id="grid-modal1-gallery">
+          <img src="images/4.jpeg"/>
+          <img src="images/5.jpeg"/>
+          <img src="images/7.jpeg"/>
+          <img src="images/8.jpeg"/>
+          <img src="images/9.jpeg"/>
+          <img src="images/10.jpeg"/>
+          <img src="images/11.jpeg"/>
+          <img src="images/12.jpeg"/>
+          <img src="images/13.jpeg"/>
+          <img src="images/14.jpeg"/>
+          <img src="images/16.jpeg"/>
+          <img src="images/17.jpeg"/>
+          <img src="images/18.jpeg"/>
+          <img src="images/19.jpeg"/>
+          <img src="images/20.jpeg"/>
+          <img src="images/21.jpeg"/>
+          <img src="images/22.jpeg"/>
+          <img src="images/23.jpeg"/>
+          <img src="images/24.jpeg"/>
+          <img src="images/25.jpeg"/>
+          <img src="images/26.jpeg"/>
+          <img src="images/27.jpeg"/>
+          <img src="images/38.jpeg"/>
+          <img src="images/معرض 1.jpeg"/>
+          <img src="images/معرض2.jpeg"/>
+          <img src="images/معرض 3.jpeg"/>
+          <img src="images/09.jpeg"/>
+          <img src="images/090.jpeg"/>
+          <img src="images/098.jpeg"/>
+          <img src="images/08.jpeg"/>
+          <img src="images/07.jpeg"/>
+          <img src="images/06.jpeg"/>
+          <img src="images/05.jpeg"/>
+          <img src="images/04.jpeg"/>
+          <img src="images/03.jpeg"/>
+          <img src="images/02.jpeg"/>
+          <img src="images/01.jpeg"/>
+          <img src="images/00.jpeg"/>
+          <img src="images/000.jpeg"/>
+          <img src="images/010.jpeg"/>
+          <img src="images/020.jpeg"/>
+          <img src="images/030.jpeg"/>
+          <img src="images/040.jpeg"/>
+        </div>
+      </div>
+      <div class="tab-content" id="modal1-material">
+        <div class="gallery-grid" id="grid-modal1-material">
+          <img src="images/خامه.jpeg"/>
+          <img src="images/خامه 6.jpeg"/>
+          <img src="images/خامه 2.jpeg"/>
+          <img src="images/خامه 3.jpeg"/>
+          <img src="images/خامه4.jpeg"/>
+          <img src="images/خامه5.jpeg"/>
+        </div>
+      </div>
+      <a href="https://wa.me/201105823919" target="_blank" class="btn-hero">اطلب الآن عبر واتساب 💬</a>
+    </div>
+  </div>
+
+  <!-- MODAL 2 -->
+  <div id="modal2" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal2')">✕</span>
+      <h3>مطبخ 4 × 4</h3>
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchTab('modal2','gallery', this)">📸 المعرض</button>
+        <button class="tab-btn" onclick="switchTab('modal2','material', this)">🪟 الخامة</button>
+      </div>
+      <div class="tab-content active" id="modal2-gallery">
+        <div class="gallery-grid" id="grid-modal2-gallery">
+          <img src="images/4.jpeg"/>
+          <img src="images/5.jpeg"/>
+          <img src="images/7.jpeg"/>
+          <img src="images/8.jpeg"/>
+          <img src="images/9.jpeg"/>
+          <img src="images/10.jpeg"/>
+          <img src="images/11.jpeg"/>
+          <img src="images/12.jpeg"/>
+          <img src="images/13.jpeg"/>
+          <img src="images/14.jpeg"/>
+          <img src="images/16.jpeg"/>
+          <img src="images/17.jpeg"/>
+          <img src="images/18.jpeg"/>
+          <img src="images/19.jpeg"/>
+          <img src="images/20.jpeg"/>
+          <img src="images/21.jpeg"/>
+          <img src="images/22.jpeg"/>
+          <img src="images/23.jpeg"/>
+          <img src="images/24.jpeg"/>
+          <img src="images/25.jpeg"/>
+          <img src="images/26.jpeg"/>
+          <img src="images/27.jpeg"/>
+          <img src="images/38.jpeg"/>
+          <img src="images/معرض 1.jpeg"/>
+          <img src="images/معرض2.jpeg"/>
+          <img src="images/معرض 3.jpeg"/>
+          <img src="images/09.jpeg"/>
+          <img src="images/090.jpeg"/>
+          <img src="images/098.jpeg"/>
+          <img src="images/08.jpeg"/>
+          <img src="images/07.jpeg"/>
+          <img src="images/06.jpeg"/>
+          <img src="images/05.jpeg"/>
+          <img src="images/04.jpeg"/>
+          <img src="images/03.jpeg"/>
+          <img src="images/02.jpeg"/>
+          <img src="images/01.jpeg"/>
+          <img src="images/00.jpeg"/>
+          <img src="images/000.jpeg"/>
+          <img src="images/010.jpeg"/>
+          <img src="images/020.jpeg"/>
+          <img src="images/030.jpeg"/>
+          <img src="images/040.jpeg"/>
+        </div>
+      </div>
+      <div class="tab-content" id="modal2-material">
+        <div class="gallery-grid" id="grid-modal2-material">
+          <img src="images/خامه.jpeg"/>
+          <img src="images/خامه 6.jpeg"/>
+          <img src="images/خامه 2.jpeg"/>
+          <img src="images/خامه 3.jpeg"/>
+          <img src="images/خامه 4+4.jpeg"/>
+          <img src="images/خامه 4+4.jpeg1.jpeg"/>
+        </div>
+      </div>
+      <a href="https://wa.me/201105823919" target="_blank" class="btn-hero">اطلب الآن عبر واتساب 💬</a>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox">
+    <span class="lb-close" onclick="closeLightbox()">✕</span>
+    <div class="lb-counter" id="lb-counter">1 / 1</div>
+    <button id="btn-prev" class="lb-arrow lb-prev" onclick="prevImage()">&#10094;</button>
+    <div class="lb-img-wrap">
+      <img id="lightbox-img" src=""/>
+      <button class="lb-save-btn" onclick="saveImage()" id="lb-save-btn">❤️ حفظ</button>
+    </div>
+    <button id="btn-next" class="lb-arrow lb-next" onclick="nextImage()">&#10095;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
